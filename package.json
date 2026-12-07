@@ -28,6 +28,6 @@
     "eslint-config-next": "16.4.5",
     "serwist": "^9.5.13",
     "typescript": "^5.9.3",
-    "vitest": "^4.0.0"
+    "vitest": "^4.1.12"
   }
 }
