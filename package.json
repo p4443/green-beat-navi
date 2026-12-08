@@ -15,15 +15,15 @@
   "dependencies": {
     "maplibre-gl": "^6.16.0",
     "next": "16.4.5",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-qr-code": "^2.2.0"
   },
   "devDependencies": {
     "@serwist/next": "^9.5.13",
     "@types/node": "^20.19.43",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.4.5",
     "serwist": "^9.5.13",
